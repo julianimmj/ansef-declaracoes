@@ -1408,5 +1408,20 @@
     "data_solicitacao": "2026-11-23 16:11:02",
     "data_analise": "2026-11-23T16:15:35.134023",
     "observacoes_admin": null
+  },
+  {
+    "id": 106,
+    "codigo_validacao": "ANSEF-2026-3AA4583A",
+    "titular_nome": "Sergio Luiz de Mello Furtado Motta",
+    "titular_cpf": "84007958149",
+    "dependentes_incluidos": "[{\"nome\": \"Sergio Luiz de Mello Furtado Motta\", \"parentesco\": \"Titular\", \"valor\": 637.83}, {\"nome\": \"Davi de Miranda Motta\", \"parentesco\": \"Filho(a)\", \"valor\": 260.55}, {\"nome\": \"Filipe de Miranda Motta\", \"parentesco\": \"Filho(a)\", \"valor\": 307.45}, {\"nome\": \"Juliany Boaventura de Miranda Motta\", \"parentesco\": \"Cônjuge\", \"valor\": 466.91}, {\"nome\": \"Levi de Miranda Motta\", \"parentesco\": \"Filho(a)\", \"valor\": 260.55}]",
+    "mes_referencia": 12,
+    "ano_referencia": 2026,
+    "data_pagamento": "01/12/2026",
+    "valor_total": 1933.2900000000002,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-01 20:37:41",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
