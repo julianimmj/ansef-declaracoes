@@ -1423,5 +1423,20 @@
     "data_solicitacao": "2026-12-01 20:37:41",
     "data_analise": "2026-12-02T10:25:00.708572",
     "observacoes_admin": null
+  },
+  {
+    "id": 107,
+    "codigo_validacao": "ANSEF-2026-ED3ED7EC",
+    "titular_nome": "Marcio Carlos Rosa",
+    "titular_cpf": "57966346668",
+    "dependentes_incluidos": "[{\"nome\": \"Rosangela Alves Soares\", \"parentesco\": \"Cônjuge\", \"valor\": 1559.13}]",
+    "mes_referencia": 12,
+    "ano_referencia": 2026,
+    "data_pagamento": "10/12/2026",
+    "valor_total": 1559.13,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-05 12:45:40",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
