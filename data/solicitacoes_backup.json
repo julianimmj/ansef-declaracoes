@@ -1453,5 +1453,20 @@
     "data_solicitacao": "2026-12-07 21:13:32",
     "data_analise": null,
     "observacoes_admin": null
+  },
+  {
+    "id": 109,
+    "codigo_validacao": "ANSEF-2026-E8917D71",
+    "titular_nome": "José Luis Cordeiro Marcheori",
+    "titular_cpf": "96808691800",
+    "dependentes_incluidos": "[{\"nome\": \"José Luis Cordeiro Marcheori\", \"parentesco\": \"Titular\", \"valor\": 1496.0}, {\"nome\": \"Teresinha Veronez M.\", \"parentesco\": \"Cônjuge\", \"valor\": 1496.0}]",
+    "mes_referencia": 11,
+    "ano_referencia": 2026,
+    "data_pagamento": "06/11/2026",
+    "valor_total": 2992.0,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-07 21:14:05",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
