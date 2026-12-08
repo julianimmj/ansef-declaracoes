@@ -1464,9 +1464,9 @@
     "ano_referencia": 2026,
     "data_pagamento": "06/11/2026",
     "valor_total": 2992.0,
-    "status": "PENDENTE",
+    "status": "REJEITADO",
     "data_solicitacao": "2026-12-07 21:14:05",
-    "data_analise": null,
-    "observacoes_admin": null
+    "data_analise": "2026-12-08T11:20:10.920913",
+    "observacoes_admin": "Duplicidade"
   }
 ]
