@@ -1468,5 +1468,20 @@
     "data_solicitacao": "2026-12-07 21:14:05",
     "data_analise": "2026-12-08T11:20:10.920913",
     "observacoes_admin": "Duplicidade"
+  },
+  {
+    "id": 110,
+    "codigo_validacao": "ANSEF-2026-F91BFA1F",
+    "titular_nome": "Renan Marçal Rodrigues",
+    "titular_cpf": "06187845862",
+    "dependentes_incluidos": "[{\"nome\": \"Renan Marçal Rodrigues\", \"parentesco\": \"Titular\", \"valor\": 2182.37}]",
+    "mes_referencia": 12,
+    "ano_referencia": 2026,
+    "data_pagamento": "04/12/2026",
+    "valor_total": 2182.37,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-11 21:19:23",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
