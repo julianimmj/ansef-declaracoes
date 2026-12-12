@@ -1483,5 +1483,20 @@
     "data_solicitacao": "2026-12-11 21:19:23",
     "data_analise": null,
     "observacoes_admin": null
+  },
+  {
+    "id": 111,
+    "codigo_validacao": "ANSEF-2026-5D4641AB",
+    "titular_nome": "Ivan Esteves Ribeiro Filho",
+    "titular_cpf": "56037031568",
+    "dependentes_incluidos": "[{\"nome\": \"Ivan Esteves Ribeiro Filho\", \"parentesco\": \"Titular\", \"valor\": 1156.84}]",
+    "mes_referencia": 12,
+    "ano_referencia": 2026,
+    "data_pagamento": "02/12/2026",
+    "valor_total": 1156.84,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-12 00:37:27",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
