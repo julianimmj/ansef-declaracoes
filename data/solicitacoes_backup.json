@@ -1498,5 +1498,20 @@
     "data_solicitacao": "2026-12-12 00:37:27",
     "data_analise": "2026-12-14T17:46:10.821473",
     "observacoes_admin": null
+  },
+  {
+    "id": 112,
+    "codigo_validacao": "ANSEF-2026-1DAEFABD",
+    "titular_nome": "José Luis Cordeiro Marcheori",
+    "titular_cpf": "96808691800",
+    "dependentes_incluidos": "[{\"nome\": \"José Luis Cordeiro Marcheori\", \"parentesco\": \"Titular\", \"valor\": 1559.13}, {\"nome\": \"Teresinha Veronez M.\", \"parentesco\": \"Cônjuge\", \"valor\": 1559.13}]",
+    "mes_referencia": 12,
+    "ano_referencia": 2026,
+    "data_pagamento": "07/12/2026",
+    "valor_total": 3118.26,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-15 11:09:19",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
