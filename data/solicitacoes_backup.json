@@ -1509,9 +1509,9 @@
     "ano_referencia": 2026,
     "data_pagamento": "07/12/2026",
     "valor_total": 3118.26,
-    "status": "PENDENTE",
+    "status": "APROVADO",
     "data_solicitacao": "2026-12-15 11:09:19",
-    "data_analise": null,
+    "data_analise": "2026-12-15T22:49:39.548822",
     "observacoes_admin": null
   }
 ]
