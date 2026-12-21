@@ -1513,5 +1513,20 @@
     "data_solicitacao": "2026-12-15 11:09:19",
     "data_analise": "2026-12-15T22:49:39.548822",
     "observacoes_admin": null
+  },
+  {
+    "id": 113,
+    "codigo_validacao": "ANSEF-2026-452CEACA",
+    "titular_nome": "Devanyr Romão Jr.",
+    "titular_cpf": "03215998882",
+    "dependentes_incluidos": "[{\"nome\": \"Devanyr Romão Jr.\", \"parentesco\": \"Titular\", \"valor\": 1559.13}, {\"nome\": \"Edneia d. Graças Oliveira R.\", \"parentesco\": \"Cônjuge\", \"valor\": 1559.13}]",
+    "mes_referencia": 12,
+    "ano_referencia": 2026,
+    "data_pagamento": "09/12/2026",
+    "valor_total": 3118.26,
+    "status": "PENDENTE",
+    "data_solicitacao": "2026-12-21 13:34:00",
+    "data_analise": null,
+    "observacoes_admin": null
   }
 ]
